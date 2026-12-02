@@ -16,10 +16,6 @@ ZGN,income_statement,2025-12-31,Normalized Income,71469278.0
 ZGN,income_statement,2025-12-31,Net Income From Continuing And Discontinued Operation,98582000.0
 ZGN,income_statement,2025-12-31,Total Expenses,1777467000.0
 ZGN,income_statement,2025-12-31,Total Operating Income As Reported,139480000.0
-ZGN,income_statement,2025-12-31,Diluted Average Shares,259426316.0
-ZGN,income_statement,2025-12-31,Basic Average Shares,259426316.0
-ZGN,income_statement,2025-12-31,Diluted EPS,0.38
-ZGN,income_statement,2025-12-31,Basic EPS,0.38
 ZGN,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,98582000.0
 ZGN,income_statement,2025-12-31,Net Income Common Stockholders,98582000.0
 ZGN,income_statement,2025-12-31,Net Income,98582000.0
@@ -62,10 +58,6 @@ ZGN,income_statement,2024-12-31,Normalized Income,84536464.0
 ZGN,income_statement,2024-12-31,Net Income From Continuing And Discontinued Operation,77083000.0
 ZGN,income_statement,2024-12-31,Total Expenses,1779795000.0
 ZGN,income_statement,2024-12-31,Total Operating Income As Reported,166852000.0
-ZGN,income_statement,2024-12-31,Diluted Average Shares,254239096.0
-ZGN,income_statement,2024-12-31,Basic Average Shares,251531105.0
-ZGN,income_statement,2024-12-31,Diluted EPS,0.3
-ZGN,income_statement,2024-12-31,Basic EPS,0.31
 ZGN,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,77083000.0
 ZGN,income_statement,2024-12-31,Net Income Common Stockholders,77083000.0
 ZGN,income_statement,2024-12-31,Net Income,77083000.0
@@ -108,10 +100,6 @@ ZGN,income_statement,2023-12-31,Normalized Income,129853760.0
 ZGN,income_statement,2023-12-31,Net Income From Continuing And Discontinued Operation,121529000.0
 ZGN,income_statement,2023-12-31,Total Expenses,1696401000.0
 ZGN,income_statement,2023-12-31,Total Operating Income As Reported,208148000.0
-ZGN,income_statement,2023-12-31,Diluted Average Shares,252363769.0
-ZGN,income_statement,2023-12-31,Basic Average Shares,247015882.0
-ZGN,income_statement,2023-12-31,Diluted EPS,0.48
-ZGN,income_statement,2023-12-31,Basic EPS,0.49
 ZGN,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,121529000.0
 ZGN,income_statement,2023-12-31,Net Income Common Stockholders,121529000.0
 ZGN,income_statement,2023-12-31,Net Income,121529000.0
@@ -155,10 +143,6 @@ ZGN,income_statement,2022-12-31,Net Income From Continuing And Discontinued Oper
 ZGN,income_statement,2022-12-31,Total Expenses,1345063000.0
 ZGN,income_statement,2022-12-31,Rent Expense Supplemental,61730000.0
 ZGN,income_statement,2022-12-31,Total Operating Income As Reported,147777000.0
-ZGN,income_statement,2022-12-31,Diluted Average Shares,240647513.0
-ZGN,income_statement,2022-12-31,Basic Average Shares,237545736.0
-ZGN,income_statement,2022-12-31,Diluted EPS,0.21
-ZGN,income_statement,2022-12-31,Basic EPS,0.22
 ZGN,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,51482000.0
 ZGN,income_statement,2022-12-31,Net Income Common Stockholders,51482000.0
 ZGN,income_statement,2022-12-31,Net Income,51482000.0
@@ -216,10 +200,6 @@ BC.MI,income_statement,2025-12-31,Net Income From Continuing And Discontinued Op
 BC.MI,income_statement,2025-12-31,Total Expenses,1165594000.0
 BC.MI,income_statement,2025-12-31,Rent Expense Supplemental,68282000.0
 BC.MI,income_statement,2025-12-31,Total Operating Income As Reported,227784000.0
-BC.MI,income_statement,2025-12-31,Diluted Average Shares,67975837.0
-BC.MI,income_statement,2025-12-31,Basic Average Shares,67975837.0
-BC.MI,income_statement,2025-12-31,Diluted EPS,1.9865
-BC.MI,income_statement,2025-12-31,Basic EPS,1.9865
 BC.MI,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,135034000.0
 BC.MI,income_statement,2025-12-31,Net Income Common Stockholders,135034000.0
 BC.MI,income_statement,2025-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -269,10 +249,6 @@ BC.MI,income_statement,2024-12-31,Net Income From Continuing And Discontinued Op
 BC.MI,income_statement,2024-12-31,Total Expenses,1058880000.0
 BC.MI,income_statement,2024-12-31,Rent Expense Supplemental,61582000.0
 BC.MI,income_statement,2024-12-31,Total Operating Income As Reported,211671000.0
-BC.MI,income_statement,2024-12-31,Diluted Average Shares,67996107.0
-BC.MI,income_statement,2024-12-31,Basic Average Shares,67996107.0
-BC.MI,income_statement,2024-12-31,Diluted EPS,1.75713
-BC.MI,income_statement,2024-12-31,Basic EPS,1.75713
 BC.MI,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,119478000.0
 BC.MI,income_statement,2024-12-31,Net Income Common Stockholders,119478000.0
 BC.MI,income_statement,2024-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -322,10 +298,6 @@ BC.MI,income_statement,2023-12-31,Net Income From Continuing And Discontinued Op
 BC.MI,income_statement,2023-12-31,Total Expenses,936435000.0
 BC.MI,income_statement,2023-12-31,Rent Expense Supplemental,50598000.0
 BC.MI,income_statement,2023-12-31,Total Operating Income As Reported,187406000.0
-BC.MI,income_statement,2023-12-31,Diluted Average Shares,67991109.0
-BC.MI,income_statement,2023-12-31,Basic Average Shares,67991292.0
-BC.MI,income_statement,2023-12-31,Diluted EPS,1.68576
-BC.MI,income_statement,2023-12-31,Basic EPS,1.68576
 BC.MI,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,114617000.0
 BC.MI,income_statement,2023-12-31,Net Income Common Stockholders,114617000.0
 BC.MI,income_statement,2023-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -375,10 +347,6 @@ BC.MI,income_statement,2022-12-31,Net Income From Continuing And Discontinued Op
 BC.MI,income_statement,2022-12-31,Total Expenses,773093000.0
 BC.MI,income_statement,2022-12-31,Rent Expense Supplemental,38561000.0
 BC.MI,income_statement,2022-12-31,Total Operating Income As Reported,134412000.0
-BC.MI,income_statement,2022-12-31,Diluted Average Shares,68000000.0
-BC.MI,income_statement,2022-12-31,Basic Average Shares,68000000.0
-BC.MI,income_statement,2022-12-31,Diluted EPS,1.18528
-BC.MI,income_statement,2022-12-31,Basic EPS,1.18528
 BC.MI,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,80599000.0
 BC.MI,income_statement,2022-12-31,Net Income Common Stockholders,80599000.0
 BC.MI,income_statement,2022-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -426,10 +394,6 @@ MONC.MI,income_statement,2025-12-31,Net Income From Continuing And Discontinued 
 MONC.MI,income_statement,2025-12-31,Total Expenses,2218772000.0
 MONC.MI,income_statement,2025-12-31,Rent Expense Supplemental,276700000.0
 MONC.MI,income_statement,2025-12-31,Total Operating Income As Reported,913356.0
-MONC.MI,income_statement,2025-12-31,Diluted Average Shares,271598300.0
-MONC.MI,income_statement,2025-12-31,Basic Average Shares,271598300.0
-MONC.MI,income_statement,2025-12-31,Diluted EPS,2.307341
-MONC.MI,income_statement,2025-12-31,Basic EPS,2.307341
 MONC.MI,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,626670000.0
 MONC.MI,income_statement,2025-12-31,Net Income Common Stockholders,626670000.0
 MONC.MI,income_statement,2025-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -472,10 +436,6 @@ MONC.MI,income_statement,2024-12-31,Net Income From Continuing And Discontinued 
 MONC.MI,income_statement,2024-12-31,Total Expenses,2185100000.0
 MONC.MI,income_statement,2024-12-31,Rent Expense Supplemental,283400000.0
 MONC.MI,income_statement,2024-12-31,Total Operating Income As Reported,916324000.0
-MONC.MI,income_statement,2024-12-31,Diluted Average Shares,270606444.0
-MONC.MI,income_statement,2024-12-31,Basic Average Shares,270606444.0
-MONC.MI,income_statement,2024-12-31,Diluted EPS,2.363565
-MONC.MI,income_statement,2024-12-31,Basic EPS,2.363565
 MONC.MI,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,639596000.0
 MONC.MI,income_statement,2024-12-31,Net Income Common Stockholders,639596000.0
 MONC.MI,income_statement,2024-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -518,10 +478,6 @@ MONC.MI,income_statement,2023-12-31,Net Income From Continuing And Discontinued 
 MONC.MI,income_statement,2023-12-31,Total Expenses,2090378000.0
 MONC.MI,income_statement,2023-12-31,Rent Expense Supplemental,247300000.0
 MONC.MI,income_statement,2023-12-31,Total Operating Income As Reported,893839000.0
-MONC.MI,income_statement,2023-12-31,Diluted Average Shares,270136798.0
-MONC.MI,income_statement,2023-12-31,Basic Average Shares,270136798.0
-MONC.MI,income_statement,2023-12-31,Diluted EPS,2.265263
-MONC.MI,income_statement,2023-12-31,Basic EPS,2.265263
 MONC.MI,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,611931000.0
 MONC.MI,income_statement,2023-12-31,Net Income Common Stockholders,611931000.0
 MONC.MI,income_statement,2023-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -562,10 +518,6 @@ MONC.MI,income_statement,2022-12-31,Net Income From Continuing And Discontinued 
 MONC.MI,income_statement,2022-12-31,Total Expenses,1828343000.0
 MONC.MI,income_statement,2022-12-31,Rent Expense Supplemental,195400000.0
 MONC.MI,income_statement,2022-12-31,Total Operating Income As Reported,774547000.0
-MONC.MI,income_statement,2022-12-31,Diluted Average Shares,270846875.0
-MONC.MI,income_statement,2022-12-31,Basic Average Shares,268974283.0
-MONC.MI,income_statement,2022-12-31,Diluted EPS,2.24
-MONC.MI,income_statement,2022-12-31,Basic EPS,2.26
 MONC.MI,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,606697000.0
 MONC.MI,income_statement,2022-12-31,Net Income Common Stockholders,606697000.0
 MONC.MI,income_statement,2022-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -603,10 +555,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2025-12-31,Net Income From Continuing And Discontinued Operation,851936000.0
 1913.HK,income_statement,2025-12-31,Total Expenses,4418481000.0
 1913.HK,income_statement,2025-12-31,Total Operating Income As Reported,1299040000.0
-1913.HK,income_statement,2025-12-31,Diluted Average Shares,2558824000.0
-1913.HK,income_statement,2025-12-31,Basic Average Shares,2558824000.0
-1913.HK,income_statement,2025-12-31,Diluted EPS,0.333
-1913.HK,income_statement,2025-12-31,Basic EPS,0.333
 1913.HK,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,851936000.0
 1913.HK,income_statement,2025-12-31,Net Income Common Stockholders,851936000.0
 1913.HK,income_statement,2025-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -646,10 +594,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2024-12-31,Total Expenses,4152007000.0
 1913.HK,income_statement,2024-12-31,Rent Expense Supplemental,119000.0
 1913.HK,income_statement,2024-12-31,Total Operating Income As Reported,1279550000.0
-1913.HK,income_statement,2024-12-31,Diluted Average Shares,2558824000.0
-1913.HK,income_statement,2024-12-31,Basic Average Shares,2558824000.0
-1913.HK,income_statement,2024-12-31,Diluted EPS,0.328
-1913.HK,income_statement,2024-12-31,Basic EPS,0.328
 1913.HK,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,838907000.0
 1913.HK,income_statement,2024-12-31,Net Income Common Stockholders,838907000.0
 1913.HK,income_statement,2024-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -689,10 +633,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2023-12-31,Total Expenses,3664719000.0
 1913.HK,income_statement,2023-12-31,Rent Expense Supplemental,134000.0
 1913.HK,income_statement,2023-12-31,Total Operating Income As Reported,1061692000.0
-1913.HK,income_statement,2023-12-31,Diluted Average Shares,2558824000.0
-1913.HK,income_statement,2023-12-31,Basic Average Shares,2558824000.0
-1913.HK,income_statement,2023-12-31,Diluted EPS,0.262
-1913.HK,income_statement,2023-12-31,Basic EPS,0.262
 1913.HK,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,671026000.0
 1913.HK,income_statement,2023-12-31,Net Income Common Stockholders,671026000.0
 1913.HK,income_statement,2023-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -732,10 +672,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2022-12-31,Total Expenses,3424684000.0
 1913.HK,income_statement,2022-12-31,Rent Expense Supplemental,130000.0
 1913.HK,income_statement,2022-12-31,Total Operating Income As Reported,775990000.0
-1913.HK,income_statement,2022-12-31,Diluted Average Shares,2558824000.0
-1913.HK,income_statement,2022-12-31,Basic Average Shares,2558824000.0
-1913.HK,income_statement,2022-12-31,Diluted EPS,0.182
-1913.HK,income_statement,2022-12-31,Basic EPS,0.182
 1913.HK,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,465193000.0
 1913.HK,income_statement,2022-12-31,Net Income Common Stockholders,465193000.0
 1913.HK,income_statement,2022-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -776,10 +712,6 @@ SFER.MI,income_statement,2025-12-31,Normalized Income,-58275731.257143
 SFER.MI,income_statement,2025-12-31,Net Income From Continuing And Discontinued Operation,-49431000.0
 SFER.MI,income_statement,2025-12-31,Total Expenses,1007931000.0
 SFER.MI,income_statement,2025-12-31,Total Operating Income As Reported,-21427000.0
-SFER.MI,income_statement,2025-12-31,Diluted Average Shares,165629069.0
-SFER.MI,income_statement,2025-12-31,Basic Average Shares,165629069.0
-SFER.MI,income_statement,2025-12-31,Diluted EPS,-0.298
-SFER.MI,income_statement,2025-12-31,Basic EPS,-0.298
 SFER.MI,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,-49431000.0
 SFER.MI,income_statement,2025-12-31,Net Income Common Stockholders,-49431000.0
 SFER.MI,income_statement,2025-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -825,10 +757,6 @@ SFER.MI,income_statement,2024-12-31,Normalized Income,-53969192.002858
 SFER.MI,income_statement,2024-12-31,Net Income From Continuing And Discontinued Operation,-68087000.0
 SFER.MI,income_statement,2024-12-31,Total Expenses,1105504000.0
 SFER.MI,income_statement,2024-12-31,Total Operating Income As Reported,-49001000.0
-SFER.MI,income_statement,2024-12-31,Diluted Average Shares,165629069.0
-SFER.MI,income_statement,2024-12-31,Basic Average Shares,165629069.0
-SFER.MI,income_statement,2024-12-31,Diluted EPS,-0.411
-SFER.MI,income_statement,2024-12-31,Basic EPS,-0.411
 SFER.MI,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,-68087000.0
 SFER.MI,income_statement,2024-12-31,Net Income Common Stockholders,-68087000.0
 SFER.MI,income_statement,2024-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -874,10 +802,6 @@ SFER.MI,income_statement,2023-12-31,Normalized Income,26991000.0
 SFER.MI,income_statement,2023-12-31,Net Income From Continuing And Discontinued Operation,26060000.0
 SFER.MI,income_statement,2023-12-31,Total Expenses,1102501000.0
 SFER.MI,income_statement,2023-12-31,Total Operating Income As Reported,72022000.0
-SFER.MI,income_statement,2023-12-31,Diluted Average Shares,165664121.0
-SFER.MI,income_statement,2023-12-31,Basic Average Shares,165516389.0
-SFER.MI,income_statement,2023-12-31,Diluted EPS,0.157
-SFER.MI,income_statement,2023-12-31,Basic EPS,0.157
 SFER.MI,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,26060000.0
 SFER.MI,income_statement,2023-12-31,Net Income Common Stockholders,26060000.0
 SFER.MI,income_statement,2023-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -923,10 +847,6 @@ SFER.MI,income_statement,2022-12-31,Normalized Income,83116214.0
 SFER.MI,income_statement,2022-12-31,Net Income From Continuing And Discontinued Operation,69609000.0
 SFER.MI,income_statement,2022-12-31,Total Expenses,1140038000.0
 SFER.MI,income_statement,2022-12-31,Total Operating Income As Reported,127938000.0
-SFER.MI,income_statement,2022-12-31,Diluted Average Shares,166322655.0
-SFER.MI,income_statement,2022-12-31,Basic Average Shares,166208310.0
-SFER.MI,income_statement,2022-12-31,Diluted EPS,0.419
-SFER.MI,income_statement,2022-12-31,Basic EPS,0.419
 SFER.MI,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,69609000.0
 SFER.MI,income_statement,2022-12-31,Net Income Common Stockholders,69609000.0
 SFER.MI,income_statement,2022-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -976,10 +896,6 @@ BOSS.DE,income_statement,2025-12-31,Normalized Income,275006250.0
 BOSS.DE,income_statement,2025-12-31,Net Income From Continuing And Discontinued Operation,249480000.0
 BOSS.DE,income_statement,2025-12-31,Total Expenses,3842043000.0
 BOSS.DE,income_statement,2025-12-31,Total Operating Income As Reported,390753000.0
-BOSS.DE,income_statement,2025-12-31,Diluted Average Shares,69016167.0
-BOSS.DE,income_statement,2025-12-31,Basic Average Shares,69016167.0
-BOSS.DE,income_statement,2025-12-31,Diluted EPS,3.61
-BOSS.DE,income_statement,2025-12-31,Basic EPS,3.61
 BOSS.DE,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,249480000.0
 BOSS.DE,income_statement,2025-12-31,Net Income Common Stockholders,249480000.0
 BOSS.DE,income_statement,2025-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -1024,10 +940,6 @@ BOSS.DE,income_statement,2024-12-31,Normalized Income,255636900.0
 BOSS.DE,income_statement,2024-12-31,Net Income From Continuing And Discontinued Operation,213468000.0
 BOSS.DE,income_statement,2024-12-31,Total Expenses,3892417000.0
 BOSS.DE,income_statement,2024-12-31,Total Operating Income As Reported,360821000.0
-BOSS.DE,income_statement,2024-12-31,Diluted Average Shares,69016167.0
-BOSS.DE,income_statement,2024-12-31,Basic Average Shares,69016167.0
-BOSS.DE,income_statement,2024-12-31,Diluted EPS,3.09
-BOSS.DE,income_statement,2024-12-31,Basic EPS,3.09
 BOSS.DE,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,213468000.0
 BOSS.DE,income_statement,2024-12-31,Net Income Common Stockholders,213468000.0
 BOSS.DE,income_statement,2024-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -1072,10 +984,6 @@ BOSS.DE,income_statement,2023-12-31,Normalized Income,267341280.0
 BOSS.DE,income_statement,2023-12-31,Net Income From Continuing And Discontinued Operation,258371000.0
 BOSS.DE,income_statement,2023-12-31,Total Expenses,3778379000.0
 BOSS.DE,income_statement,2023-12-31,Total Operating Income As Reported,410337000.0
-BOSS.DE,income_statement,2023-12-31,Diluted Average Shares,69016167.0
-BOSS.DE,income_statement,2023-12-31,Basic Average Shares,69016167.0
-BOSS.DE,income_statement,2023-12-31,Diluted EPS,3.74
-BOSS.DE,income_statement,2023-12-31,Basic EPS,3.74
 BOSS.DE,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,258371000.0
 BOSS.DE,income_statement,2023-12-31,Net Income Common Stockholders,258371000.0
 BOSS.DE,income_statement,2023-12-31,Otherunder Preferred Stock Dividend,0.0
@@ -1120,10 +1028,6 @@ BOSS.DE,income_statement,2022-12-31,Normalized Income,223067780.0
 BOSS.DE,income_statement,2022-12-31,Net Income From Continuing And Discontinued Operation,209495000.0
 BOSS.DE,income_statement,2022-12-31,Total Expenses,3315959000.0
 BOSS.DE,income_statement,2022-12-31,Total Operating Income As Reported,335419000.0
-BOSS.DE,income_statement,2022-12-31,Diluted Average Shares,69016167.0
-BOSS.DE,income_statement,2022-12-31,Basic Average Shares,69016167.0
-BOSS.DE,income_statement,2022-12-31,Diluted EPS,3.04
-BOSS.DE,income_statement,2022-12-31,Basic EPS,3.04
 BOSS.DE,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,209495000.0
 BOSS.DE,income_statement,2022-12-31,Net Income Common Stockholders,209495000.0
 BOSS.DE,income_statement,2022-12-31,Otherunder Preferred Stock Dividend,0.0
