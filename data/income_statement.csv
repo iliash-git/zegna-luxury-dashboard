@@ -7,7 +7,6 @@ ZGN,income_statement,2025-12-31,Total Unusual Items Excluding Goodwill,34671000.
 ZGN,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,98582000.0
 ZGN,income_statement,2025-12-31,Reconciled Depreciation,259923000.0
 ZGN,income_statement,2025-12-31,Reconciled Cost Of Revenue,622910000.0
-ZGN,income_statement,2025-12-31,EBITDA,439924000.0
 ZGN,income_statement,2025-12-31,EBIT,180001000.0
 ZGN,income_statement,2025-12-31,Net Interest Income,-34633000.0
 ZGN,income_statement,2025-12-31,Interest Expense,39959000.0
@@ -16,10 +15,6 @@ ZGN,income_statement,2025-12-31,Normalized Income,71469278.0
 ZGN,income_statement,2025-12-31,Net Income From Continuing And Discontinued Operation,98582000.0
 ZGN,income_statement,2025-12-31,Total Expenses,1777467000.0
 ZGN,income_statement,2025-12-31,Total Operating Income As Reported,139480000.0
-ZGN,income_statement,2025-12-31,Diluted Average Shares,259426316.0
-ZGN,income_statement,2025-12-31,Basic Average Shares,259426316.0
-ZGN,income_statement,2025-12-31,Diluted EPS,0.38
-ZGN,income_statement,2025-12-31,Basic EPS,0.38
 ZGN,income_statement,2025-12-31,Diluted NI Availto Com Stockholders,98582000.0
 ZGN,income_statement,2025-12-31,Net Income Common Stockholders,98582000.0
 ZGN,income_statement,2025-12-31,Net Income,98582000.0
@@ -43,7 +38,6 @@ ZGN,income_statement,2025-12-31,General And Administrative Expense,1033871000.0
 ZGN,income_statement,2025-12-31,Other Gand A,1033871000.0
 ZGN,income_statement,2025-12-31,Gross Profit,1294037000.0
 ZGN,income_statement,2025-12-31,Cost Of Revenue,622910000.0
-ZGN,income_statement,2025-12-31,Total Revenue,1916947000.0
 ZGN,income_statement,2025-12-31,Operating Revenue,1916947000.0
 ZGN,income_statement,2024-12-31,Tax Effect Of Unusual Items,-3255536.0
 ZGN,income_statement,2024-12-31,Tax Rate For Calcs,0.304
@@ -53,7 +47,6 @@ ZGN,income_statement,2024-12-31,Total Unusual Items Excluding Goodwill,-10709000
 ZGN,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,77083000.0
 ZGN,income_statement,2024-12-31,Reconciled Depreciation,235950000.0
 ZGN,income_statement,2024-12-31,Reconciled Cost Of Revenue,650087000.0
-ZGN,income_statement,2024-12-31,EBITDA,406229000.0
 ZGN,income_statement,2024-12-31,EBIT,170279000.0
 ZGN,income_statement,2024-12-31,Net Interest Income,-26596000.0
 ZGN,income_statement,2024-12-31,Interest Expense,39671000.0
@@ -62,10 +55,6 @@ ZGN,income_statement,2024-12-31,Normalized Income,84536464.0
 ZGN,income_statement,2024-12-31,Net Income From Continuing And Discontinued Operation,77083000.0
 ZGN,income_statement,2024-12-31,Total Expenses,1779795000.0
 ZGN,income_statement,2024-12-31,Total Operating Income As Reported,166852000.0
-ZGN,income_statement,2024-12-31,Diluted Average Shares,254239096.0
-ZGN,income_statement,2024-12-31,Basic Average Shares,251531105.0
-ZGN,income_statement,2024-12-31,Diluted EPS,0.3
-ZGN,income_statement,2024-12-31,Basic EPS,0.31
 ZGN,income_statement,2024-12-31,Diluted NI Availto Com Stockholders,77083000.0
 ZGN,income_statement,2024-12-31,Net Income Common Stockholders,77083000.0
 ZGN,income_statement,2024-12-31,Net Income,77083000.0
@@ -89,7 +78,6 @@ ZGN,income_statement,2024-12-31,General And Administrative Expense,1008324000.0
 ZGN,income_statement,2024-12-31,Other Gand A,1008324000.0
 ZGN,income_statement,2024-12-31,Gross Profit,1296560000.0
 ZGN,income_statement,2024-12-31,Cost Of Revenue,650087000.0
-ZGN,income_statement,2024-12-31,Total Revenue,1946647000.0
 ZGN,income_statement,2024-12-31,Operating Revenue,1946647000.0
 ZGN,income_statement,2023-12-31,Tax Effect Of Unusual Items,-2055240.0
 ZGN,income_statement,2023-12-31,Tax Rate For Calcs,0.198
@@ -99,7 +87,6 @@ ZGN,income_statement,2023-12-31,Total Unusual Items Excluding Goodwill,-10380000
 ZGN,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,121529000.0
 ZGN,income_statement,2023-12-31,Reconciled Depreciation,194952000.0
 ZGN,income_statement,2023-12-31,Reconciled Cost Of Revenue,680235000.0
-ZGN,income_statement,2023-12-31,EBITDA,394737000.0
 ZGN,income_statement,2023-12-31,EBIT,199785000.0
 ZGN,income_statement,2023-12-31,Net Interest Income,-25721000.0
 ZGN,income_statement,2023-12-31,Interest Expense,30691000.0
@@ -108,10 +95,6 @@ ZGN,income_statement,2023-12-31,Normalized Income,129853760.0
 ZGN,income_statement,2023-12-31,Net Income From Continuing And Discontinued Operation,121529000.0
 ZGN,income_statement,2023-12-31,Total Expenses,1696401000.0
 ZGN,income_statement,2023-12-31,Total Operating Income As Reported,208148000.0
-ZGN,income_statement,2023-12-31,Diluted Average Shares,252363769.0
-ZGN,income_statement,2023-12-31,Basic Average Shares,247015882.0
-ZGN,income_statement,2023-12-31,Diluted EPS,0.48
-ZGN,income_statement,2023-12-31,Basic EPS,0.49
 ZGN,income_statement,2023-12-31,Diluted NI Availto Com Stockholders,121529000.0
 ZGN,income_statement,2023-12-31,Net Income Common Stockholders,121529000.0
 ZGN,income_statement,2023-12-31,Net Income,121529000.0
@@ -135,7 +118,6 @@ ZGN,income_statement,2023-12-31,General And Administrative Expense,901364000.0
 ZGN,income_statement,2023-12-31,Other Gand A,901364000.0
 ZGN,income_statement,2023-12-31,Gross Profit,1224314000.0
 ZGN,income_statement,2023-12-31,Cost Of Revenue,680235000.0
-ZGN,income_statement,2023-12-31,Total Revenue,1904549000.0
 ZGN,income_statement,2023-12-31,Operating Revenue,1904549000.0
 ZGN,income_statement,2022-12-31,Tax Effect Of Unusual Items,-10773636.0
 ZGN,income_statement,2022-12-31,Tax Rate For Calcs,0.354
@@ -145,7 +127,6 @@ ZGN,income_statement,2022-12-31,Total Unusual Items Excluding Goodwill,-30434000
 ZGN,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,51482000.0
 ZGN,income_statement,2022-12-31,Reconciled Depreciation,173521000.0
 ZGN,income_statement,2022-12-31,Reconciled Cost Of Revenue,564832000.0
-ZGN,income_statement,2022-12-31,EBITDA,290625000.0
 ZGN,income_statement,2022-12-31,EBIT,117104000.0
 ZGN,income_statement,2022-12-31,Net Interest Income,-18461000.0
 ZGN,income_statement,2022-12-31,Interest Expense,16023000.0
@@ -155,10 +136,6 @@ ZGN,income_statement,2022-12-31,Net Income From Continuing And Discontinued Oper
 ZGN,income_statement,2022-12-31,Total Expenses,1345063000.0
 ZGN,income_statement,2022-12-31,Rent Expense Supplemental,61730000.0
 ZGN,income_statement,2022-12-31,Total Operating Income As Reported,147777000.0
-ZGN,income_statement,2022-12-31,Diluted Average Shares,240647513.0
-ZGN,income_statement,2022-12-31,Basic Average Shares,237545736.0
-ZGN,income_statement,2022-12-31,Diluted EPS,0.21
-ZGN,income_statement,2022-12-31,Basic EPS,0.22
 ZGN,income_statement,2022-12-31,Diluted NI Availto Com Stockholders,51482000.0
 ZGN,income_statement,2022-12-31,Net Income Common Stockholders,51482000.0
 ZGN,income_statement,2022-12-31,Net Income,51482000.0
@@ -196,7 +173,6 @@ ZGN,income_statement,2022-12-31,Other Gand A,695084000.0
 ZGN,income_statement,2022-12-31,Salaries And Wages,395087000.0
 ZGN,income_statement,2022-12-31,Gross Profit,928008000.0
 ZGN,income_statement,2022-12-31,Cost Of Revenue,564832000.0
-ZGN,income_statement,2022-12-31,Total Revenue,1492840000.0
 ZGN,income_statement,2022-12-31,Operating Revenue,1492840000.0
 BC.MI,income_statement,2025-12-31,Tax Effect Of Unusual Items,-5863170.914362
 BC.MI,income_statement,2025-12-31,Tax Rate For Calcs,0.285396
@@ -206,7 +182,6 @@ BC.MI,income_statement,2025-12-31,Total Unusual Items Excluding Goodwill,-205440
 BC.MI,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,135034000.0
 BC.MI,income_statement,2025-12-31,Reconciled Depreciation,180612000.0
 BC.MI,income_statement,2025-12-31,Reconciled Cost Of Revenue,119364000.0
-BC.MI,income_statement,2025-12-31,EBITDA,419554000.0
 BC.MI,income_statement,2025-12-31,EBIT,238942000.0
 BC.MI,income_statement,2025-12-31,Net Interest Income,-36611000.0
 BC.MI,income_statement,2025-12-31,Interest Expense,40246000.0
@@ -245,7 +220,6 @@ BC.MI,income_statement,2025-12-31,General And Administrative Expense,31956000.0
 BC.MI,income_statement,2025-12-31,Rent And Landing Fees,68282000.0
 BC.MI,income_statement,2025-12-31,Gross Profit,1288587000.0
 BC.MI,income_statement,2025-12-31,Cost Of Revenue,119364000.0
-BC.MI,income_statement,2025-12-31,Total Revenue,1407951000.0
 BC.MI,income_statement,2025-12-31,Operating Revenue,1407951000.0
 BC.MI,income_statement,2024-12-31,Tax Effect Of Unusual Items,-2769288.504871
 BC.MI,income_statement,2024-12-31,Tax Rate For Calcs,0.284994
@@ -255,7 +229,6 @@ BC.MI,income_statement,2024-12-31,Total Unusual Items Excluding Goodwill,-971700
 BC.MI,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,119478000.0
 BC.MI,income_statement,2024-12-31,Reconciled Depreciation,153004000.0
 BC.MI,income_statement,2024-12-31,Reconciled Cost Of Revenue,99383000.0
-BC.MI,income_statement,2024-12-31,EBITDA,361702000.0
 BC.MI,income_statement,2024-12-31,EBIT,208698000.0
 BC.MI,income_statement,2024-12-31,Net Interest Income,-25231000.0
 BC.MI,income_statement,2024-12-31,Interest Expense,28961000.0
@@ -294,7 +267,6 @@ BC.MI,income_statement,2024-12-31,General And Administrative Expense,29612000.0
 BC.MI,income_statement,2024-12-31,Rent And Landing Fees,61582000.0
 BC.MI,income_statement,2024-12-31,Gross Profit,1179157000.0
 BC.MI,income_statement,2024-12-31,Cost Of Revenue,99383000.0
-BC.MI,income_statement,2024-12-31,Total Revenue,1278540000.0
 BC.MI,income_statement,2024-12-31,Operating Revenue,1278540000.0
 BC.MI,income_statement,2023-12-31,Tax Effect Of Unusual Items,-5669258.167427
 BC.MI,income_statement,2023-12-31,Tax Rate For Calcs,0.2857
@@ -304,7 +276,6 @@ BC.MI,income_statement,2023-12-31,Total Unusual Items Excluding Goodwill,-198400
 BC.MI,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,114617000.0
 BC.MI,income_statement,2023-12-31,Reconciled Depreciation,138845000.0
 BC.MI,income_statement,2023-12-31,Reconciled Cost Of Revenue,111911000.0
-BC.MI,income_statement,2023-12-31,EBITDA,330558000.0
 BC.MI,income_statement,2023-12-31,EBIT,191713000.0
 BC.MI,income_statement,2023-12-31,Net Interest Income,-17926000.0
 BC.MI,income_statement,2023-12-31,Interest Expense,18372000.0
@@ -343,7 +314,6 @@ BC.MI,income_statement,2023-12-31,General And Administrative Expense,24509000.0
 BC.MI,income_statement,2023-12-31,Rent And Landing Fees,50598000.0
 BC.MI,income_statement,2023-12-31,Gross Profit,1027509000.0
 BC.MI,income_statement,2023-12-31,Cost Of Revenue,111911000.0
-BC.MI,income_statement,2023-12-31,Total Revenue,1139420000.0
 BC.MI,income_statement,2023-12-31,Operating Revenue,1139420000.0
 BC.MI,income_statement,2022-12-31,Tax Effect Of Unusual Items,-5431287.0
 BC.MI,income_statement,2022-12-31,Tax Rate For Calcs,0.2965
@@ -353,7 +323,6 @@ BC.MI,income_statement,2022-12-31,Total Unusual Items Excluding Goodwill,-183180
 BC.MI,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,80599000.0
 BC.MI,income_statement,2022-12-31,Reconciled Depreciation,131945000.0
 BC.MI,income_statement,2022-12-31,Reconciled Cost Of Revenue,97885000.0
-BC.MI,income_statement,2022-12-31,EBITDA,270052000.0
 BC.MI,income_statement,2022-12-31,EBIT,138107000.0
 BC.MI,income_statement,2022-12-31,Net Interest Income,-14800000.0
 BC.MI,income_statement,2022-12-31,Interest Expense,14140000.0
@@ -392,7 +361,6 @@ BC.MI,income_statement,2022-12-31,General And Administrative Expense,19281000.0
 BC.MI,income_statement,2022-12-31,Rent And Landing Fees,38561000.0
 BC.MI,income_statement,2022-12-31,Gross Profit,821823000.0
 BC.MI,income_statement,2022-12-31,Cost Of Revenue,97885000.0
-BC.MI,income_statement,2022-12-31,Total Revenue,919708000.0
 BC.MI,income_statement,2022-12-31,Operating Revenue,919708000.0
 MONC.MI,income_statement,2025-12-31,Tax Effect Of Unusual Items,0.0
 MONC.MI,income_statement,2025-12-31,Tax Rate For Calcs,0.293634
@@ -400,7 +368,6 @@ MONC.MI,income_statement,2025-12-31,Normalized EBITDA,1266661000.0
 MONC.MI,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,626670000.0
 MONC.MI,income_statement,2025-12-31,Reconciled Depreciation,336684000.0
 MONC.MI,income_statement,2025-12-31,Reconciled Cost Of Revenue,685931000.0
-MONC.MI,income_statement,2025-12-31,EBITDA,1266661000.0
 MONC.MI,income_statement,2025-12-31,EBIT,929977000.0
 MONC.MI,income_statement,2025-12-31,Net Interest Income,-16991000.0
 MONC.MI,income_statement,2025-12-31,Interest Expense,42805000.0
@@ -432,7 +399,6 @@ MONC.MI,income_statement,2025-12-31,General And Administrative Expense,329332000
 MONC.MI,income_statement,2025-12-31,Rent And Landing Fees,276700000.0
 MONC.MI,income_statement,2025-12-31,Gross Profit,2446197000.0
 MONC.MI,income_statement,2025-12-31,Cost Of Revenue,685931000.0
-MONC.MI,income_statement,2025-12-31,Total Revenue,3132128000.0
 MONC.MI,income_statement,2025-12-31,Operating Revenue,3132128000.0
 MONC.MI,income_statement,2024-12-31,Tax Effect Of Unusual Items,2227497.749528
 MONC.MI,income_statement,2024-12-31,Tax Rate For Calcs,0.297
@@ -442,7 +408,6 @@ MONC.MI,income_statement,2024-12-31,Total Unusual Items Excluding Goodwill,-7500
 MONC.MI,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,639596000.0
 MONC.MI,income_statement,2024-12-31,Reconciled Depreciation,306844000.0
 MONC.MI,income_statement,2024-12-31,Reconciled Cost Of Revenue,682367000.0
-MONC.MI,income_statement,2024-12-31,EBITDA,1250430000.0
 MONC.MI,income_statement,2024-12-31,EBIT,943586000.0
 MONC.MI,income_statement,2024-12-31,Net Interest Income,-4812000.0
 MONC.MI,income_statement,2024-12-31,Interest Expense,33777000.0
@@ -476,7 +441,6 @@ MONC.MI,income_statement,2024-12-31,General And Administrative Expense,319556000
 MONC.MI,income_statement,2024-12-31,Rent And Landing Fees,283400000.0
 MONC.MI,income_statement,2024-12-31,Gross Profit,2426557000.0
 MONC.MI,income_statement,2024-12-31,Cost Of Revenue,682367000.0
-MONC.MI,income_statement,2024-12-31,Total Revenue,3108924000.0
 MONC.MI,income_statement,2024-12-31,Operating Revenue,3108924000.0
 MONC.MI,income_statement,2023-12-31,Tax Effect Of Unusual Items,0.0
 MONC.MI,income_statement,2023-12-31,Tax Rate For Calcs,0.297
@@ -484,7 +448,6 @@ MONC.MI,income_statement,2023-12-31,Normalized EBITDA,1194670000.0
 MONC.MI,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,611931000.0
 MONC.MI,income_statement,2023-12-31,Reconciled Depreciation,291700000.0
 MONC.MI,income_statement,2023-12-31,Reconciled Cost Of Revenue,683387000.0
-MONC.MI,income_statement,2023-12-31,EBITDA,1194670000.0
 MONC.MI,income_statement,2023-12-31,EBIT,902970000.0
 MONC.MI,income_statement,2023-12-31,Net Interest Income,-20994000.0
 MONC.MI,income_statement,2023-12-31,Interest Expense,32335000.0
@@ -516,7 +479,6 @@ MONC.MI,income_statement,2023-12-31,General And Administrative Expense,297431000
 MONC.MI,income_statement,2023-12-31,Rent And Landing Fees,247300000.0
 MONC.MI,income_statement,2023-12-31,Gross Profit,2300830000.0
 MONC.MI,income_statement,2023-12-31,Cost Of Revenue,683387000.0
-MONC.MI,income_statement,2023-12-31,Total Revenue,2984217000.0
 MONC.MI,income_statement,2023-12-31,Operating Revenue,2984217000.0
 MONC.MI,income_statement,2022-12-31,Tax Effect Of Unusual Items,0.0
 MONC.MI,income_statement,2022-12-31,Tax Rate For Calcs,0.188
@@ -524,7 +486,6 @@ MONC.MI,income_statement,2022-12-31,Normalized EBITDA,1038521000.0
 MONC.MI,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,606697000.0
 MONC.MI,income_statement,2022-12-31,Reconciled Depreciation,264917000.0
 MONC.MI,income_statement,2022-12-31,Reconciled Cost Of Revenue,615047000.0
-MONC.MI,income_statement,2022-12-31,EBITDA,1038521000.0
 MONC.MI,income_statement,2022-12-31,EBIT,773604000.0
 MONC.MI,income_statement,2022-12-31,Net Interest Income,-22736000.0
 MONC.MI,income_statement,2022-12-31,Interest Expense,26273000.0
@@ -554,7 +515,6 @@ MONC.MI,income_statement,2022-12-31,Selling And Marketing Expense,929329000.0
 MONC.MI,income_statement,2022-12-31,General And Administrative Expense,283967000.0
 MONC.MI,income_statement,2022-12-31,Gross Profit,1987843000.0
 MONC.MI,income_statement,2022-12-31,Cost Of Revenue,615047000.0
-MONC.MI,income_statement,2022-12-31,Total Revenue,2602890000.0
 MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2025-12-31,Tax Effect Of Unusual Items,0.0
 1913.HK,income_statement,2025-12-31,Tax Rate For Calcs,0.288326
@@ -562,7 +522,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,851936000.0
 1913.HK,income_statement,2025-12-31,Reconciled Depreciation,815098000.0
 1913.HK,income_statement,2025-12-31,Reconciled Cost Of Revenue,1125444000.0
-1913.HK,income_statement,2025-12-31,EBITDA,2120396000.0
 1913.HK,income_statement,2025-12-31,EBIT,1305298000.0
 1913.HK,income_statement,2025-12-31,Net Interest Income,-90525000.0
 1913.HK,income_statement,2025-12-31,Interest Expense,104014000.0
@@ -592,7 +551,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2025-12-31,General And Administrative Expense,389388000.0
 1913.HK,income_statement,2025-12-31,Gross Profit,4592077000.0
 1913.HK,income_statement,2025-12-31,Cost Of Revenue,1125444000.0
-1913.HK,income_statement,2025-12-31,Total Revenue,5717521000.0
 1913.HK,income_statement,2025-12-31,Operating Revenue,5717521000.0
 1913.HK,income_statement,2024-12-31,Tax Effect Of Unusual Items,0.0
 1913.HK,income_statement,2024-12-31,Tax Rate For Calcs,0.290499
@@ -600,7 +558,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,838907000.0
 1913.HK,income_statement,2024-12-31,Reconciled Depreciation,734663000.0
 1913.HK,income_statement,2024-12-31,Reconciled Cost Of Revenue,1094865000.0
-1913.HK,income_statement,2024-12-31,EBITDA,2013761000.0
 1913.HK,income_statement,2024-12-31,EBIT,1279098000.0
 1913.HK,income_statement,2024-12-31,Net Interest Income,-80448000.0
 1913.HK,income_statement,2024-12-31,Interest Expense,90375000.0
@@ -631,7 +588,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2024-12-31,General And Administrative Expense,343211000.0
 1913.HK,income_statement,2024-12-31,Gross Profit,4336692000.0
 1913.HK,income_statement,2024-12-31,Cost Of Revenue,1094865000.0
-1913.HK,income_statement,2024-12-31,Total Revenue,5431557000.0
 1913.HK,income_statement,2024-12-31,Operating Revenue,5431557000.0
 1913.HK,income_statement,2023-12-31,Tax Effect Of Unusual Items,0.0
 1913.HK,income_statement,2023-12-31,Tax Rate For Calcs,0.306827
@@ -639,7 +595,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,671026000.0
 1913.HK,income_statement,2023-12-31,Reconciled Depreciation,676380000.0
 1913.HK,income_statement,2023-12-31,Reconciled Cost Of Revenue,924640000.0
-1913.HK,income_statement,2023-12-31,EBITDA,1725973000.0
 1913.HK,income_statement,2023-12-31,EBIT,1049593000.0
 1913.HK,income_statement,2023-12-31,Net Interest Income,-63549000.0
 1913.HK,income_statement,2023-12-31,Interest Expense,78130000.0
@@ -670,7 +625,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2023-12-31,General And Administrative Expense,296549000.0
 1913.HK,income_statement,2023-12-31,Gross Profit,3801771000.0
 1913.HK,income_statement,2023-12-31,Cost Of Revenue,924640000.0
-1913.HK,income_statement,2023-12-31,Total Revenue,4726411000.0
 1913.HK,income_statement,2023-12-31,Operating Revenue,4726411000.0
 1913.HK,income_statement,2022-12-31,Tax Effect Of Unusual Items,0.0
 1913.HK,income_statement,2022-12-31,Tax Rate For Calcs,0.34
@@ -678,7 +632,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,465193000.0
 1913.HK,income_statement,2022-12-31,Reconciled Depreciation,662424000.0
 1913.HK,income_statement,2022-12-31,Reconciled Cost Of Revenue,888580000.0
-1913.HK,income_statement,2022-12-31,EBITDA,1420505000.0
 1913.HK,income_statement,2022-12-31,EBIT,758081000.0
 1913.HK,income_statement,2022-12-31,Net Interest Income,-45800000.0
 1913.HK,income_statement,2022-12-31,Interest Expense,47106000.0
@@ -709,7 +662,6 @@ MONC.MI,income_statement,2022-12-31,Operating Revenue,2602890000.0
 1913.HK,income_statement,2022-12-31,General And Administrative Expense,293172000.0
 1913.HK,income_statement,2022-12-31,Gross Profit,3312094000.0
 1913.HK,income_statement,2022-12-31,Cost Of Revenue,888580000.0
-1913.HK,income_statement,2022-12-31,Total Revenue,4200674000.0
 1913.HK,income_statement,2022-12-31,Operating Revenue,4200674000.0
 SFER.MI,income_statement,2025-12-31,Tax Effect Of Unusual Items,602268.742857
 SFER.MI,income_statement,2025-12-31,Tax Rate For Calcs,0.063752
@@ -719,7 +671,6 @@ SFER.MI,income_statement,2025-12-31,Total Unusual Items Excluding Goodwill,94470
 SFER.MI,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,-49431000.0
 SFER.MI,income_statement,2025-12-31,Reconciled Depreciation,141397000.0
 SFER.MI,income_statement,2025-12-31,Reconciled Cost Of Revenue,311531000.0
-SFER.MI,income_statement,2025-12-31,EBITDA,113752000.0
 SFER.MI,income_statement,2025-12-31,EBIT,-27645000.0
 SFER.MI,income_statement,2025-12-31,Net Interest Income,-19550000.0
 SFER.MI,income_statement,2025-12-31,Interest Expense,24855000.0
@@ -754,7 +705,6 @@ SFER.MI,income_statement,2025-12-31,Selling And Marketing Expense,508210000.0
 SFER.MI,income_statement,2025-12-31,General And Administrative Expense,124815000.0
 SFER.MI,income_statement,2025-12-31,Gross Profit,665000000.0
 SFER.MI,income_statement,2025-12-31,Cost Of Revenue,311531000.0
-SFER.MI,income_statement,2025-12-31,Total Revenue,976531000.0
 SFER.MI,income_statement,2025-12-31,Operating Revenue,976531000.0
 SFER.MI,income_statement,2024-12-31,Tax Effect Of Unusual Items,-1557192.002858
 SFER.MI,income_statement,2024-12-31,Tax Rate For Calcs,0.099342
@@ -764,7 +714,6 @@ SFER.MI,income_statement,2024-12-31,Total Unusual Items Excluding Goodwill,-1567
 SFER.MI,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,-68087000.0
 SFER.MI,income_statement,2024-12-31,Reconciled Depreciation,178921000.0
 SFER.MI,income_statement,2024-12-31,Reconciled Cost Of Revenue,295098000.0
-SFER.MI,income_statement,2024-12-31,EBITDA,130500000.0
 SFER.MI,income_statement,2024-12-31,EBIT,-48421000.0
 SFER.MI,income_statement,2024-12-31,Net Interest Income,-18937000.0
 SFER.MI,income_statement,2024-12-31,Interest Expense,27156000.0
@@ -799,7 +748,6 @@ SFER.MI,income_statement,2024-12-31,Selling And Marketing Expense,583180000.0
 SFER.MI,income_statement,2024-12-31,General And Administrative Expense,157093000.0
 SFER.MI,income_statement,2024-12-31,Gross Profit,740008000.0
 SFER.MI,income_statement,2024-12-31,Cost Of Revenue,295098000.0
-SFER.MI,income_statement,2024-12-31,Total Revenue,1035106000.0
 SFER.MI,income_statement,2024-12-31,Operating Revenue,1035106000.0
 SFER.MI,income_statement,2023-12-31,Tax Effect Of Unusual Items,-294000.0
 SFER.MI,income_statement,2023-12-31,Tax Rate For Calcs,0.24
@@ -809,7 +757,6 @@ SFER.MI,income_statement,2023-12-31,Total Unusual Items Excluding Goodwill,-1225
 SFER.MI,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,26060000.0
 SFER.MI,income_statement,2023-12-31,Reconciled Depreciation,179789000.0
 SFER.MI,income_statement,2023-12-31,Reconciled Cost Of Revenue,316839000.0
-SFER.MI,income_statement,2023-12-31,EBITDA,248726000.0
 SFER.MI,income_statement,2023-12-31,EBIT,68937000.0
 SFER.MI,income_statement,2023-12-31,Net Interest Income,-16582000.0
 SFER.MI,income_statement,2023-12-31,Interest Expense,23353000.0
@@ -844,7 +791,6 @@ SFER.MI,income_statement,2023-12-31,Selling And Marketing Expense,568344000.0
 SFER.MI,income_statement,2023-12-31,General And Administrative Expense,137142000.0
 SFER.MI,income_statement,2023-12-31,Gross Profit,839432000.0
 SFER.MI,income_statement,2023-12-31,Cost Of Revenue,316839000.0
-SFER.MI,income_statement,2023-12-31,Total Revenue,1156271000.0
 SFER.MI,income_statement,2023-12-31,Operating Revenue,1156271000.0
 SFER.MI,income_statement,2022-12-31,Tax Effect Of Unusual Items,-7401786.0
 SFER.MI,income_statement,2022-12-31,Tax Rate For Calcs,0.354
@@ -854,7 +800,6 @@ SFER.MI,income_statement,2022-12-31,Total Unusual Items Excluding Goodwill,-2090
 SFER.MI,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,69609000.0
 SFER.MI,income_statement,2022-12-31,Reconciled Depreciation,170962000.0
 SFER.MI,income_statement,2022-12-31,Reconciled Cost Of Revenue,350693000.0
-SFER.MI,income_statement,2022-12-31,EBITDA,288228000.0
 SFER.MI,income_statement,2022-12-31,EBIT,117266000.0
 SFER.MI,income_statement,2022-12-31,Net Interest Income,-11874000.0
 SFER.MI,income_statement,2022-12-31,Interest Expense,16104000.0
@@ -893,7 +838,6 @@ SFER.MI,income_statement,2022-12-31,Selling And Marketing Expense,545231000.0
 SFER.MI,income_statement,2022-12-31,General And Administrative Expense,168819000.0
 SFER.MI,income_statement,2022-12-31,Gross Profit,901115000.0
 SFER.MI,income_statement,2022-12-31,Cost Of Revenue,350693000.0
-SFER.MI,income_statement,2022-12-31,Total Revenue,1251808000.0
 SFER.MI,income_statement,2022-12-31,Operating Revenue,1251808000.0
 BOSS.DE,income_statement,2025-12-31,Tax Effect Of Unusual Items,-8508750.0
 BOSS.DE,income_statement,2025-12-31,Tax Rate For Calcs,0.25
@@ -903,7 +847,6 @@ BOSS.DE,income_statement,2025-12-31,Total Unusual Items Excluding Goodwill,-3403
 BOSS.DE,income_statement,2025-12-31,Net Income From Continuing Operation Net Minority Interest,249480000.0
 BOSS.DE,income_statement,2025-12-31,Reconciled Depreciation,390880000.0
 BOSS.DE,income_statement,2025-12-31,Reconciled Cost Of Revenue,1643458000.0
-BOSS.DE,income_statement,2025-12-31,EBITDA,788848000.0
 BOSS.DE,income_statement,2025-12-31,EBIT,397968000.0
 BOSS.DE,income_statement,2025-12-31,Net Interest Income,-50032000.0
 BOSS.DE,income_statement,2025-12-31,Interest Expense,53116000.0
@@ -937,7 +880,6 @@ BOSS.DE,income_statement,2025-12-31,Selling And Marketing Expense,1767595000.0
 BOSS.DE,income_statement,2025-12-31,General And Administrative Expense,365763000.0
 BOSS.DE,income_statement,2025-12-31,Gross Profit,2626380000.0
 BOSS.DE,income_statement,2025-12-31,Cost Of Revenue,1643458000.0
-BOSS.DE,income_statement,2025-12-31,Total Revenue,4269838000.0
 BOSS.DE,income_statement,2025-12-31,Operating Revenue,4269838000.0
 BOSS.DE,income_statement,2024-12-31,Tax Effect Of Unusual Items,-14816100.0
 BOSS.DE,income_statement,2024-12-31,Tax Rate For Calcs,0.26
@@ -947,7 +889,6 @@ BOSS.DE,income_statement,2024-12-31,Total Unusual Items Excluding Goodwill,-5698
 BOSS.DE,income_statement,2024-12-31,Net Income From Continuing Operation Net Minority Interest,213468000.0
 BOSS.DE,income_statement,2024-12-31,Reconciled Depreciation,414206000.0
 BOSS.DE,income_statement,2024-12-31,Reconciled Cost Of Revenue,1647508000.0
-BOSS.DE,income_statement,2024-12-31,EBITDA,771940000.0
 BOSS.DE,income_statement,2024-12-31,EBIT,357734000.0
 BOSS.DE,income_statement,2024-12-31,Net Interest Income,-53252000.0
 BOSS.DE,income_statement,2024-12-31,Interest Expense,56231000.0
@@ -981,7 +922,6 @@ BOSS.DE,income_statement,2024-12-31,Selling And Marketing Expense,1814041000.0
 BOSS.DE,income_statement,2024-12-31,General And Administrative Expense,367043000.0
 BOSS.DE,income_statement,2024-12-31,Gross Profit,2659841000.0
 BOSS.DE,income_statement,2024-12-31,Cost Of Revenue,1647508000.0
-BOSS.DE,income_statement,2024-12-31,Total Revenue,4307349000.0
 BOSS.DE,income_statement,2024-12-31,Operating Revenue,4307349000.0
 BOSS.DE,income_statement,2023-12-31,Tax Effect Of Unusual Items,-2832720.0
 BOSS.DE,income_statement,2023-12-31,Tax Rate For Calcs,0.24
@@ -991,7 +931,6 @@ BOSS.DE,income_statement,2023-12-31,Total Unusual Items Excluding Goodwill,-1180
 BOSS.DE,income_statement,2023-12-31,Net Income From Continuing Operation Net Minority Interest,258371000.0
 BOSS.DE,income_statement,2023-12-31,Reconciled Depreciation,341697000.0
 BOSS.DE,income_statement,2023-12-31,Reconciled Cost Of Revenue,1616606000.0
-BOSS.DE,income_statement,2023-12-31,EBITDA,744425000.0
 BOSS.DE,income_statement,2023-12-31,EBIT,402728000.0
 BOSS.DE,income_statement,2023-12-31,Net Interest Income,-46815000.0
 BOSS.DE,income_statement,2023-12-31,Interest Expense,45839000.0
@@ -1025,7 +964,6 @@ BOSS.DE,income_statement,2023-12-31,Selling And Marketing Expense,1736196000.0
 BOSS.DE,income_statement,2023-12-31,General And Administrative Expense,362252000.0
 BOSS.DE,income_statement,2023-12-31,Gross Profit,2580851000.0
 BOSS.DE,income_statement,2023-12-31,Cost Of Revenue,1616606000.0
-BOSS.DE,income_statement,2023-12-31,Total Revenue,4197457000.0
 BOSS.DE,income_statement,2023-12-31,Operating Revenue,4197457000.0
 BOSS.DE,income_statement,2022-12-31,Tax Effect Of Unusual Items,-3828220.0
 BOSS.DE,income_statement,2022-12-31,Tax Rate For Calcs,0.22
@@ -1035,7 +973,6 @@ BOSS.DE,income_statement,2022-12-31,Total Unusual Items Excluding Goodwill,-1740
 BOSS.DE,income_statement,2022-12-31,Net Income From Continuing Operation Net Minority Interest,209495000.0
 BOSS.DE,income_statement,2022-12-31,Reconciled Depreciation,345026000.0
 BOSS.DE,income_statement,2022-12-31,Reconciled Cost Of Revenue,1395052000.0
-BOSS.DE,income_statement,2022-12-31,EBITDA,656400000.0
 BOSS.DE,income_statement,2022-12-31,EBIT,311374000.0
 BOSS.DE,income_statement,2022-12-31,Net Interest Income,-24582000.0
 BOSS.DE,income_statement,2022-12-31,Interest Expense,26079000.0
@@ -1065,5 +1002,4 @@ BOSS.DE,income_statement,2022-12-31,Selling And Marketing Expense,1538506000.0
 BOSS.DE,income_statement,2022-12-31,General And Administrative Expense,301718000.0
 BOSS.DE,income_statement,2022-12-31,Gross Profit,2256326000.0
 BOSS.DE,income_statement,2022-12-31,Cost Of Revenue,1395052000.0
-BOSS.DE,income_statement,2022-12-31,Total Revenue,3651378000.0
 BOSS.DE,income_statement,2022-12-31,Operating Revenue,3651378000.0
