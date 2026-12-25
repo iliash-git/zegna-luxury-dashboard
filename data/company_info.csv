@@ -2,6 +2,6 @@ ticker,company_name,country,is_focus,currency,exchange,sector,industry,website,e
 ZGN,Ermenegildo Zegna,Italy,True,USD,NYQ,Consumer Cyclical,Apparel Manufacturing,https://www.zegnagroup.com,7600,2621671424,3571528448,9.75,15.95,8.65
 BC.MI,Brunello Cucinelli,Italy,False,EUR,MIL,Consumer Cyclical,Luxury Goods,https://www.brunellocucinelli.it,3542,4859279872,5922595840,71.46,99.88,69.02
 MONC.MI,Moncler,Italy,False,EUR,MIL,Consumer Cyclical,Apparel Manufacturing,https://www.monclergroup.com,8032,9764431872,9857922048,35.9,59.34,34.56
-1913.HK,Prada,Italy,False,HKD,HKG,Consumer Cyclical,Luxury Goods,https://www.1913group.com,18000,84543545344,89909436416,33.04,45.86,32.44
+1913.HK,Prada,Italy,False,HKD,HKG,Consumer Cyclical,Luxury Goods,https://www.1913group.com,18000,84543545344,88374149120,33.04,45.86,32.44
 SFER.MI,Salvatore Ferragamo,Italy,False,EUR,MIL,Consumer Cyclical,Luxury Goods,https://group.ferragamo.com,3275,819165120,1249109760,4.99,11.21,4.8
 BOSS.DE,Hugo Boss,Germany,False,EUR,GER,Consumer Cyclical,Apparel Manufacturing,https://www.hugoboss.com,16663,2594553856,3293909504,37.7,40.52,33.85
